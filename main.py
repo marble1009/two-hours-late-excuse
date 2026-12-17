@@ -2,6 +2,7 @@
 """Two Hours Late, One Perfect Excuse (make.fun, free entry)."""
 import os
 
+# Blame the cat; every boss with a cat will understand.
 LINE = (
     "So sorry — my alarm did go off, but my cat sat on my face and "
     "negotiated a two-hour extension. On my way now."

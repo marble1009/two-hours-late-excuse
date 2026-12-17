@@ -1,5 +1,5 @@
 # two-hours-late-excuse
 
-make.fun free entry. Run `python3 main.py`; writes to $MAKEFUN_OUTPUT_DIR (default /output).
+[![make.fun · u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 
-![make.fun](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3.svg)
+make.fun free entry. Run `python3 main.py`; writes to $MAKEFUN_OUTPUT_DIR (default /output).
